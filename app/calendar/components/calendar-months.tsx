@@ -75,7 +75,7 @@ export function CalendarMonths({ events, defaultTime }: CalendarMonthsProps) {
               const cancelled = !!event.cancelled;
               const time = event.time === "" ? defaultTime : event.time;
               return (
-                <li key={event._key} className={`flex flex-col md:flex-row gap-3 rounded-lg border-2 p-4 shadow-sm ${cancelled ? "opacity-60 border-foreground/60" : "border-secondary"}`}>
+                <li key={event._key} className={`flex flex-row gap-3 rounded-lg border-2 p-4 shadow-sm ${cancelled ? "opacity-60 border-foreground/60" : "border-secondary"}`}>
                   <div className="flex flex-wrap items-center gap-3">
                     <span className={`rounded-full px-3 py-1 text-xs font-bold tracking-widest text-white uppercase ${cancelled ? "bg-foreground" : "bg-secondary"}`}>
                       {cancelled ? "Cancelled" : weekday}
